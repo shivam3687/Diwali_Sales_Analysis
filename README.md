@@ -1,68 +1,70 @@
-**Diwali Sales Data Analysis**
+# Diwali Sales Data Analysis
 
-This project analyzes the Diwali sales data to uncover customer behavior and trends during the festive period. The dataset includes customer demographics, product details, and transaction information, allowing for insights into gender-based spending, age group distribution, and more.
+## Project Overview
+This project analyzes Diwali sales data to understand customer purchasing behavior during the festive season. The analysis explores trends based on gender, age group, region, and product categories.
 
-**Overview**
+## Dataset
+The dataset contains **11,251 records and 15 features**, including:
 
-This project aims to analyze customer purchasing patterns during the Diwali festival sales event. Key insights such as the amount spent based on gender, age group, and region have been visualized to help understand customer preferences and behaviors.
+- User_ID
+- Gender
+- Age Group
+- Marital Status
+- State
+- Occupation
+- Product Category
+- Orders
+- Amount
 
-**Technologies**
+## Technologies Used
 
-The project is implemented using the following libraries:
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
 
-**Python**
+## Data Cleaning
 
-**pandas**: for data manipulation and analysis
+- Removed unnecessary columns (`Status`, `Unnamed: 1`)
+- Handled missing values in the `Amount` column
+- Converted data types where necessary
 
-**numpy**: for numerical operations
+## Exploratory Data Analysis
 
-**seaborn** and **matplotlib**: for data visualization
+The following analyses were performed:
 
-**Dataset Description**
+- Gender-wise spending analysis
+- Age group purchase behavior
+- State-wise sales distribution
+- Product category popularity
+- Occupation-based spending patterns
 
-The dataset used for this analysis contains 11,251 records and 15 features:
+## Key Insights
 
-**User_ID**: Unique identifier for each customer
+- Female customers contribute the majority of purchases.
+- Customers aged **26–35** spend the most during Diwali sales.
+- Most purchases come from **Uttar Pradesh, Maharashtra, and Karnataka**.
+- Married women aged **26–35** working in IT and Healthcare sectors are major buyers.
 
-**Cust_name**: Name of the customer
+## Project Structure
 
-**Product_ID**: Identifier for each product purchased
+Diwali_Sales_Analysis/
+│
+├── Diwali_Sales Data.csv
+├── Diwali_sales.ipynb
+└── README.md
 
-**Gender**: Gender of the customer (Male/Female)
+## Future Improvements
 
-**Age Group**: Age group of the customer
+- Build a Power BI or Tableau dashboard
+- Implement machine learning for purchase prediction
+- Create an interactive Streamlit dashboard
 
-**Marital_Status**: Marital status of the customer (1 = Married, 0 = Single)
+## Author
 
-**State**: State where the purchase was made
+Shivam Kumar  
+Computer Science Student | Aspiring Data Analyst  
 
-**Zone**: Geographic zone of the customer
-
-**Occupation**: Customer's occupation
-
-**Product_Category**: Category of the purchased product
-
-**Orders**: Number of orders placed by the customer
-
-**Amount**: Total amount spent by the customer
-
-**Cleaned Dataset**
-
-Dropped columns: Status, Unnamed: 1 (both irrelevant)
-Removed null values from the Amount column.
-
-**Analysis**
-
-Some of the key questions analyzed in this project:
-
-How do spending habits differ between males and females?
-Which age group spends the most during Diwali sales?
-What is the geographical distribution of Diwali shoppers?
-
-**Results**
-
-**Gender**: Males tend to spend more on average than females during Diwali sales.
-
-**Age Group**: Customers between the ages of 26-35 are the highest spenders.
-
-**Regions**: The Southern zone has the most active Diwali shoppers.
+GitHub: https://github.com/shivam3687
